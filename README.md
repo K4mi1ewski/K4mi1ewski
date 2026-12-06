@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/sunset-banner.jpg" alt="Minecraft sunset over a savanna, with a player and tamed wolves on a hilltop" width="100%" />
+</p>
+
 <h1 align="center">Hi 👋, I'm Kamil</h1>
 <h3 align="center">Software Engineer · ML & Agentic AI · C++ / Python</h3>
 <p align="center">MSc student in Applied Computer Science @ AGH University of Krakow</p>
@@ -14,7 +18,7 @@
 
     </td>
     <td width="45%" align="center" valign="middle">
-      <img src="gif.gif" alt="Animated GIF" width="300"/>
+      <img src="assets/gif.gif" alt="Animated GIF" width="300"/>
     </td>
   </tr>
 </table>
