@@ -67,11 +67,19 @@
   </tr>
 </table>
 
-<details>
-<summary><b>📊 GitHub stats</b></summary>
-<br>
+<h3 align="left">📊 GitHub stats:</h3>
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=K4mi1ewski&show_icons=true&theme=transparent&hide_border=true&locale=en" alt="Kamil's GitHub stats" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=K4mi1ewski&layout=compact&theme=transparent&hide_border=true&locale=en" alt="Kamil's most used languages" height="165"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=K4mi1ewski&theme=transparent" alt="Kamil's GitHub stats" height="170" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=K4mi1ewski&theme=transparent" alt="Kamil's top languages by commit" height="170" />
 </p>
-</details>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=K4mi1ewski&theme=transparent&hide_border=true" alt="Kamil's GitHub contribution streak" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/K4mi1ewski/K4mi1ewski/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/K4mi1ewski/K4mi1ewski/output/github-snake.svg" />
+    <img src="https://raw.githubusercontent.com/K4mi1ewski/K4mi1ewski/output/github-snake.svg" alt="Snake eating Kamil's contribution graph" />
+  </picture>
+</p>
