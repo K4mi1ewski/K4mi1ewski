@@ -75,11 +75,3 @@
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=K4mi1ewski&theme=transparent&hide_border=true" alt="Kamil's GitHub contribution streak" />
 </p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/K4mi1ewski/K4mi1ewski/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/K4mi1ewski/K4mi1ewski/output/github-snake.svg" />
-    <img src="https://raw.githubusercontent.com/K4mi1ewski/K4mi1ewski/output/github-snake.svg" alt="Snake eating Kamil's contribution graph" />
-  </picture>
-</p>
